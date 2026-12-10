@@ -1,0 +1,14 @@
+{
+  "theme.NotFound.title": {
+    "message": "Page not found",
+    "description": "The title of the 404 page"
+  },
+  "theme.NotFound.p1": {
+    "message": "There is no page at this address. It may have moved, or the link may have a typo.",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "Select Yuca at the top of the page to go back to the docs home.",
+    "description": "The second paragraph of the 404 page"
+  }
+}

@@ -1,0 +1,117 @@
+/* The Yuca logo is drawn for a dark background (#0f1a14, the brand's), so the navbar and footer stay dark in both themes. */
+.navbar--dark,
+.footer--dark {
+  --ifm-navbar-background-color: #0f1a14;
+  --ifm-footer-background-color: #0f1a14;
+}
+
+/* Brand green as the primary. Light mode uses a darker step of the logo's sage so links and active items stay above 4.5:1 on white. */
+:root {
+  --ifm-color-primary: #3d7a36;
+  --ifm-color-primary-dark: #376e31;
+  --ifm-color-primary-darker: #34682e;
+  --ifm-color-primary-darkest: #2b5526;
+  --ifm-color-primary-light: #43863b;
+  --ifm-color-primary-lighter: #468c3e;
+  --ifm-color-primary-lightest: #4f9f46;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #a3c39c;
+  --ifm-color-primary-dark: #8fb686;
+  --ifm-color-primary-darker: #85af7b;
+  --ifm-color-primary-darkest: #68995d;
+  --ifm-color-primary-light: #b7d0b2;
+  --ifm-color-primary-lighter: #c1d7bd;
+  --ifm-color-primary-lightest: #e0ebde;
+}
+
+/* The navbar (and its mobile menu) is dark in both themes, so it always takes the light sage. */
+.navbar--dark {
+  --ifm-color-primary: #a3c39c;
+  --ifm-menu-color-active: #a3c39c;
+}
+
+/* Active state carried by more than color. */
+.navbar--dark .navbar__link--active {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.4em;
+}
+
+.theme-doc-markdown a:not(.hash-link) {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.theme-doc-markdown :is(th, td) {
+  text-align: start;
+  vertical-align: top;
+}
+
+/* Long code identifiers may break, so a table fits instead of hiding columns. */
+.theme-doc-markdown td:first-child code {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 996px) {
+  .theme-doc-markdown table {
+    --ifm-table-cell-padding: 0.5rem;
+  }
+
+  .theme-doc-markdown td code {
+    overflow-wrap: anywhere;
+  }
+}
+
+/* On narrow screens the diagram keeps a readable size and scrolls sideways.
+   shortcut: assumes every diagram is drawn at least 48rem wide (the one today is 1063px); a narrower one would be scaled up, so scope this per diagram if one is added. */
+.docusaurus-mermaid-container {
+  overflow-x: auto;
+}
+
+.docusaurus-mermaid-container svg {
+  min-width: 48rem;
+}
+
+/* Sidebar groups (Get started, Run it, Reference) are labels, not links: no hover, no active color, and the pages under
+   them sit on the same edge. */
+.theme-doc-sidebar-item-category-level-1 > .menu__list-item-collapsible:has(> .menu__link:not([href])) {
+  margin-top: 0.75rem;
+  background: none;
+}
+
+.theme-doc-sidebar-item-category-level-1 > .menu__list-item-collapsible > .menu__link:not([href]) {
+  color: var(--ifm-menu-color);
+  font-size: 0.875rem;
+  font-weight: 700;
+  background: none;
+  cursor: default;
+}
+
+.theme-doc-sidebar-item-category-level-1:has(> .menu__list-item-collapsible > .menu__link:not([href])) > .menu__list {
+  padding-inline-start: 0;
+}
+
+/* Search. Its results open inside the dark navbar, which carries the dark theme's sage as primary, so in the light theme
+   they take the light theme's green back. Hit paths use the theme's secondary text instead of the plugin's gray, which
+   falls under 4.5:1. */
+.navbar--dark .navbar__search {
+  --search-local-highlight-color: #3d7a36;
+  --search-local-muted-color: var(--ifm-color-emphasis-700);
+}
+
+/* The results would inherit the navbar's white text, which the empty state shows on a light panel. */
+.navbar--dark .navbar__search [role='listbox'] {
+  color: var(--ifm-font-color-base);
+}
+
+[data-theme='dark'] .navbar--dark .navbar__search {
+  --search-local-highlight-color: #a3c39c;
+  --search-local-hit-active-color: #0f1a14;
+}
+
+/* Room for the clear button, so a long query does not run under it. */
+.navbar--dark .navbar__search-input:focus {
+  padding-inline-end: 2rem;
+}
