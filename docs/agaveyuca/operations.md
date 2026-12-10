@@ -4,8 +4,6 @@ description: Turn the AgaveYuca client off at runtime, upgrade to a new release,
 sidebar_label: Operations
 ---
 
-# AgaveYuca operations
-
 ## Turn it off
 
 At runtime, with no restart:

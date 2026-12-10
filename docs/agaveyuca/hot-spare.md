@@ -4,8 +4,6 @@ description: Run an AgaveYuca hot spare, and move your identity to it with set-i
 sidebar_label: Hot spare
 ---
 
-# AgaveYuca hot spare
-
 The builder keeps one session per identity and ends the older one, so two
 machines running the same identity knock each other off. Whatever the
 method, the machine giving up the identity leaves it before the other
@@ -32,7 +30,7 @@ Leave the spare out of the session alerts in [Metrics](./metrics.md).
 The spare cannot test its path to the builder before the switch. Check
 instead that its outbound firewall lets TCP 18200 out, and that it
 connects from the address it will show in gossip
-([Address](../general/joining.md#address)).
+([Address](../run/joining.md#address)).
 
 Point `--identity` at a link to the identity the machine runs, so a
 restart comes back with the same one. `/path/to/identity.json` must be

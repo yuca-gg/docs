@@ -4,8 +4,6 @@ description: The FireYuca metrics to alert on, and a reference for the client's 
 sidebar_label: Metrics
 ---
 
-# FireYuca metrics
-
 Prometheus serves the metrics at `http://127.0.0.1:7999/metrics` by default (`[tiles.metric]`). Each series carries
 the tile that owns it: `kind="yucacl",kind_id="0"` for `yucacl_*`, `kind="pack"` for `pack_yucacl_*` and
 `kind="motor"` for `motor_yucacl_*`. Counters end in `_total`; histograms are exported as `_bucket`, `_sum` and

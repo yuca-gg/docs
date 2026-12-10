@@ -4,8 +4,6 @@ description: Every key of the FireYuca client, the checks at boot, and a complet
 sidebar_label: Configuration
 ---
 
-# FireYuca configuration
-
 ## The `[tiles.yucacl]` keys
 
 | Key | Default | Meaning |
@@ -17,7 +15,7 @@ sidebar_label: Configuration
 ```toml
 [tiles.yucacl]
     enabled = true
-    builders = [ "<builder>:18200" ]
+    builders = [ "104.204.141.147:18200" ]
     bundle_streams = 1
 ```
 
@@ -231,7 +229,7 @@ telemetry = true
 
     # The builder: host:port, plaintext gRPC, resolved once at boot.
     # AgaveYuca: --yuca-builders. Default [].
-    builders = [ "<builder>:18200" ]
+    builders = [ "104.204.141.147:18200" ]
 
     # ForwardBundles streams the session opens for the Block Engine
     # bundles forwarded to the active builder, 1 to 4. With one stream,

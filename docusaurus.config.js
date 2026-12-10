@@ -47,16 +47,12 @@ module.exports = {
   ],
   themeConfig: {
     navbar: {
-      style: 'dark',
-      logo: {alt: 'Yuca', src: 'img/logo.svg'},
+      logo: {alt: 'Yuca', src: 'img/logo-light.svg', srcDark: 'img/logo.svg'},
       items: [
-        {type: 'docSidebar', sidebarId: 'general', label: 'Overview', position: 'left'},
-        {type: 'docSidebar', sidebarId: 'fireyuca', label: 'FireYuca', position: 'left'},
-        {type: 'docSidebar', sidebarId: 'agaveyuca', label: 'AgaveYuca', position: 'left'},
-        {href: 'https://github.com/yuca-gg', label: 'GitHub', position: 'right'},
+        {href: 'https://github.com/yuca-gg', position: 'right', className: 'navbar-icon-github', 'aria-label': 'Yuca on GitHub'},
       ],
     },
-    footer: {style: 'dark', links: [{label: 'contact@yuca.gg', href: 'mailto:contact@yuca.gg'}], copyright: 'Yuca'},
+    footer: {links: [{label: 'contact@yuca.gg', href: 'mailto:contact@yuca.gg'}], copyright: 'Yuca'},
     mermaid: {theme: {light: 'neutral', dark: 'dark'}},
     prism: {theme: codeLight, darkTheme: codeDark, additionalLanguages: ['toml', 'bash', 'ini']},
   },

@@ -1,10 +1,7 @@
 ---
-sidebar_position: 3
 title: Who can connect
-description: "Any validator can connect to the Yuca builder: the address to connect from, the session limit and the network the client needs."
+description: The address your client must connect from, the session limit, and the network the client needs.
 ---
-
-# Who can connect
 
 Any validator can connect to the builder. There is nothing to sign up for and nothing to send: run one of the clients
 and point it at the builder. The builder admits validators by itself. It refreshes who it admits when it boots and about
@@ -20,7 +17,7 @@ Check both on the validator's host:
 
 ```bash
 solana gossip | grep <identity pubkey>   # the IP gossip shows for your identity
-ip route get <builder IP>                # src: the address the client connects from
+ip route get 104.204.141.147            # src: the address the client connects from
 ```
 
 Behind NAT, the builder sees your public address, which `ip route` does not show. It must be the gossip address too.
@@ -30,12 +27,8 @@ address in at its next refresh, once the new address has reached it through goss
 
 ## Connect
 
-Set the builder in your client as `<builder address>:18200`. The setup guide of your client has the steps:
-[FireYuca](../fireyuca/setup.md) or [AgaveYuca](../agaveyuca/setup.md).
-
-:::caution[Pending]
-The builder's public address, and what a validator earns from running Yuca. To be written.
-:::
+Set the builder in your client as `104.204.141.147:18200`, the address in [Endpoints](./endpoints.md). The setup
+guide of your client has the steps: [FireYuca](../fireyuca/setup.md) or [AgaveYuca](../agaveyuca/setup.md).
 
 ## Sessions
 

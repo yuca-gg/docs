@@ -4,8 +4,6 @@ description: Run a FireYuca hot spare, and move your identity to it with Firedan
 sidebar_label: Hot spare
 ---
 
-# FireYuca hot spare
-
 The builder keeps one session per identity and ends the older one, so two
 machines running the same identity knock each other off. Whatever the
 method, the machine giving up the identity leaves it before the other
@@ -35,7 +33,7 @@ Leave the spare out of the session alerts in [Metrics](./metrics.md).
 The spare cannot test its path to the builder before the switch. Check
 instead that its outbound firewall lets TCP 18200 out, and that it
 connects from the address it will show in gossip
-([Address](../general/joining.md#address)).
+([Address](../run/joining.md#address)).
 
 An identity switch closes the session and reconnects under the new
 identity at once (`yucacl: identity switched to <pubkey>, reconnecting`).

@@ -1,15 +1,13 @@
 ---
 title: AgaveYuca overview
-description: AgaveYuca is jito-solana with the Yuca client, so the Yuca builder can build the block in your leader slots.
+description: What AgaveYuca is, what it needs on top of a jito-solana validator, and where to start.
 sidebar_label: Overview
 ---
-
-# AgaveYuca overview
 
 AgaveYuca is jito-solana with the Yuca client. In your leader slots the Yuca builder builds the block, and your
 validator executes and shreds it. When the builder is not active, your validator goes back to its own block production
 at once.
-[How a leader slot works](../general/how-it-works.md) has the details.
+[How a leader slot works](../concepts/how-it-works.md) has the details.
 
 The current release, `v4.5.0-jito+agaveyuca.1`, is jito-solana `v4.5.0-jito` with the client. The client takes the
 place of Jito's BAM connection, so the two do not run together. The build announces gossip client ID 18, `AgaveYuca`,
@@ -31,7 +29,7 @@ Everything a jito-solana validator needs (see the
   extensions).
 - **glibc 2.38 or newer** for the release binary (Ubuntu 24.04 or newer). Check with `ldd --version`.
 - **Access and network**: any validator can connect. The client must connect from your validator's gossip address,
-  and needs two outbound paths. Both are in [Who can connect](../general/joining.md). Nothing new inbound.
+  and needs two outbound paths. Both are in [Who can connect](../run/joining.md). Nothing new inbound.
 
 ## Pages
 

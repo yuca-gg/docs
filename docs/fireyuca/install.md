@@ -4,8 +4,6 @@ description: Download the FireYuca binary for your CPU and verify it, or build i
 sidebar_label: Install
 ---
 
-# Install FireYuca
-
 Download the current release, `v26.11.3+fireyuca.1`, from its
 [release page](https://github.com/yuca-gg/fireyuca/releases/tag/v26.11.3%2Bfireyuca.1). Releases are tagged
 `v<Firedancer>+fireyuca.<N>`: the Firedancer release the client is built on, then the client's release on it.

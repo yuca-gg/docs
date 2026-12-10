@@ -4,15 +4,13 @@ description: Set up FireYuca step by step, from checking that your validator can
 sidebar_label: Set up
 ---
 
-# Set up FireYuca
-
 Follow these steps in order. The other pages are the reference for each piece.
 
 ## 1. Check that your validator can connect
 
 There is nothing to sign up for: the builder admits your validator by itself. Its firewall accepts the client only from
 the IPv4 address your validator advertises in gossip. Check that the client connects from that address, as in
-[Who can connect](../general/joining.md#address).
+[Who can connect](../run/joining.md#address).
 
 ## 2. Download the binary
 
@@ -30,7 +28,7 @@ instead: boot refuses a key set twice (`duplicate key`).
 ```toml
 [tiles.yucacl]
     enabled = true
-    builders = [ "<builder>:18200" ]
+    builders = [ "104.204.141.147:18200" ]
 ```
 
 The client also needs `[layout] enable_block_production = true`, the default. The other keys and their defaults are
@@ -48,7 +46,7 @@ Check the memory the config needs, the client included:
 
 ## 4. Open the network
 
-Open the outbound paths in [Who can connect](../general/joining.md#network).
+Open the outbound paths in [Who can connect](../run/joining.md#network).
 
 Moving from Agave: Firedancer does not use `--dynamic-port-range`. Open inbound the ports in the
 [example config](./configuration.md#example-config): UDP gossip (8001, also TCP), TPU (9001, 9007), shreds (8003),

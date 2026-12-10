@@ -4,8 +4,6 @@ description: Download the AgaveYuca binary and verify it, or build it from sourc
 sidebar_label: Install
 ---
 
-# Install AgaveYuca
-
 Download the current release, `v4.5.0-jito+agaveyuca.1`, from its
 [release page](https://github.com/yuca-gg/agaveyuca/releases/tag/v4.5.0-jito%2Bagaveyuca.1). Releases are tagged
 `<jito-solana tag>+agaveyuca.<N>`: the jito-solana release the client is built on, then the client's release on it.

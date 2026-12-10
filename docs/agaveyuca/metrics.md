@@ -4,8 +4,6 @@ description: The AgaveYuca datapoints to alert on, and a reference for the datap
 sidebar_label: Metrics
 ---
 
-# AgaveYuca metrics
-
 The client writes its datapoints every second, wherever `SOLANA_METRICS_CONFIG` sends your validator's metrics today,
 and to the log as `datapoint: yuca_client ...` lines.
 

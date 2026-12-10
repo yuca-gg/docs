@@ -1,10 +1,7 @@
 ---
-sidebar_position: 2
 title: How a leader slot works
-description: How your validator's session with the builder works, who builds each leader slot, and what happens when the builder is down or late.
+description: The session between your validator and the builder, what happens in each of your leader slots, and how the session is secured.
 ---
-
-# How a leader slot works
 
 ## The session
 
@@ -12,7 +9,7 @@ Your validator keeps one session with the builder, at all times. A session is a 
 YucaApi port (18200 by default) carrying gRPC.
 
 When a session opens, the builder sends a challenge and your validator signs it with its identity key. The builder
-checks that it admits that identity ([Who can connect](./joining.md)). After that, the two exchange
+checks that it admits that identity ([Who can connect](../run/joining.md)). After that, the two exchange
 heartbeats: the builder sends one every 2 s, and a session with no heartbeat from the builder for 6 s, or that waits
 5 s for an answer to a call, closes and reconnects after a randomized backoff of 0.125 s to 1 s.
 
@@ -47,22 +44,7 @@ With a Block Engine connected, your validator runs the tip crank first in each s
 today, and forwards the Block Engine's bundles to the builder. The builder does not take the block until the Block
 Engine has reported a block builder, because the tip crank needs it.
 
-## Who builds a slot
-
-Who builds a slot is settled when the slot opens. If the builder becomes active in the middle of a slot, it builds
-from your next leader slot.
-
-| Situation | What happens |
-| --- | --- |
-| The builder is not active when the slot opens (down, on standby, not yet authenticated, client turned off, or no block builder reported by the Block Engine yet) | Your validator builds the slot itself, as it would without the client |
-| The builder goes away during the slot | The block comes back to your validator at once, and it builds the rest of the slot. The session reconnects after a backoff of at most 1 s |
-| The builder is active but late | The slot holds only what the builder sent in time. Your validator does not fill it with its own transactions |
-
-### The TPU after a disconnect
-
-Gossip keeps advertising the builder's TPU for 5 s after it goes away, so a short disconnect does not move it. After
-5 s with no active builder, gossip advertises your own TPU again. Turning the client off by hand gives the TPU back at
-once.
+What happens when the builder is down, goes away mid-slot or runs late is in [Fallback](./fallback.md).
 
 ## Security
 

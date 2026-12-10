@@ -4,8 +4,6 @@ description: "How to tell AgaveYuca works: what get-yuca-config prints, the log 
 sidebar_label: Check it works
 ---
 
-# Check AgaveYuca works
-
 ## `get-yuca-config`
 
 Run this as the user the validator runs as, since it talks to the admin socket in the ledger directory:

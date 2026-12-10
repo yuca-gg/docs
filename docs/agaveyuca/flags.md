@@ -4,13 +4,11 @@ description: The AgaveYuca command-line flags, and the admin RPC commands that c
 sidebar_label: Flags
 ---
 
-# AgaveYuca flags
-
 Add the client's flags to the command line you run jito-solana with
-today. Set `--yuca-builders` to the builder's address ([Who can connect](../general/joining.md#connect)):
+today. Set `--yuca-builders` to the builder's address ([Who can connect](../run/joining.md#connect)):
 
 ```bash
---yuca-builders <builder>:18200
+--yuca-builders 104.204.141.147:18200
 ```
 
 | Flag | Default | What it does |

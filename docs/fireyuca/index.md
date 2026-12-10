@@ -1,14 +1,12 @@
 ---
 title: FireYuca overview
-description: FireYuca is Firedancer with the Yuca client, so the Yuca builder can build the block in your leader slots.
+description: What FireYuca is, what it needs on top of a Firedancer validator, and where to start.
 sidebar_label: Overview
 ---
 
-# FireYuca overview
-
 FireYuca is Firedancer with the Yuca client, a tile called `yucacl`. In your leader slots the Yuca builder builds the
 block, and your validator executes and shreds it. When the builder is not active, your validator goes back to its own
-block production at once. [How a leader slot works](../general/how-it-works.md) has the details.
+block production at once. [How a leader slot works](../concepts/how-it-works.md) has the details.
 
 The current release, `v26.11.3+fireyuca.1`, is Firedancer `v26.11.3` with the client tile. Firedancer v26.11 is full
 Firedancer and runs Alpenglow only: it has no Frankendancer build and no Tower. The release announces gossip client ID
@@ -29,7 +27,7 @@ Everything a Firedancer validator needs (see the
 - **One more tile**: one CPU core and 32 more 2 MiB huge pages (64 MiB). Gigantic pages do not change. Run
   `firedancer mem` for your own config.
 - **Access and network**: any validator can connect. The client must connect from your validator's gossip address,
-  and needs two outbound paths. Both are in [Who can connect](../general/joining.md). The client listens on nothing.
+  and needs two outbound paths. Both are in [Who can connect](../run/joining.md). The client listens on nothing.
 
 The Jito Block Engine (`[tiles.bundle]`) is optional. Without it the builder builds from its own TPU only, with no
 Block Engine bundles and no tips.

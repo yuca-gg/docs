@@ -4,8 +4,6 @@ description: "How to tell FireYuca works: what get-yucacl prints, the log lines 
 sidebar_label: Check it works
 ---
 
-# Check FireYuca works
-
 ## `get-yucacl`
 
 ```bash
