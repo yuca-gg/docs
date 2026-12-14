@@ -4,8 +4,8 @@ description: Download the FireYuca binary for your CPU and verify it, or build i
 sidebar_label: Install
 ---
 
-Download the current release, `v26.11.3+fireyuca.1`, from its
-[release page](https://github.com/yuca-gg/fireyuca/releases/tag/v26.11.3%2Bfireyuca.1). Releases are tagged
+Download the current release, `v26.11.4+fireyuca.1`, from its
+[release page](https://github.com/yuca-gg/fireyuca/releases/tag/v26.11.4%2Bfireyuca.1). Releases are tagged
 `v<Firedancer>+fireyuca.<N>`: the Firedancer release the client is built on, then the client's release on it.
 
 ## Pick the binary for your CPU
@@ -27,15 +27,15 @@ grep -m1 -ow avx512f /proc/cpuinfo
 ## Download and verify
 
 ```bash
-BASE=https://github.com/yuca-gg/fireyuca/releases/download/v26.11.3%2Bfireyuca.1
+BASE=https://github.com/yuca-gg/fireyuca/releases/download/v26.11.4%2Bfireyuca.1
 curl -fLO "$BASE/firedancer-linux-amd64"
-curl -fLO "$BASE/fireyuca_26.11.3%2Bfireyuca.1_checksums.txt"
+curl -fLO "$BASE/fireyuca_26.11.4%2Bfireyuca.1_checksums.txt"
 sha256sum -c --ignore-missing fireyuca_*_checksums.txt
 chmod +x firedancer-linux-amd64
 ./firedancer-linux-amd64 version
 ```
 
-`sha256sum` must print `OK` for the binary you downloaded, and `version` prints `26.11.3` and the commit the binary was
+`sha256sum` must print `OK` for the binary you downloaded, and `version` prints `26.11.4` and the commit the binary was
 built from. These docs call the binary `firedancer-linux-amd64`; on Zen 4 and Zen 5, use the file you downloaded.
 
 Keep the binary you run today next to the new one, to go back to.

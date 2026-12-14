@@ -8,12 +8,12 @@ FireYuca is Firedancer with the Yuca client, a tile called `yucacl`. In your lea
 block, and your validator executes and shreds it. When the builder is not active, your validator goes back to its own
 block production at once. [How a leader slot works](../concepts/how-it-works.md) has the details.
 
-The current release, `v26.11.3+fireyuca.1`, is Firedancer `v26.11.3` with the client tile. Firedancer v26.11 is full
+The current release, `v26.11.4+fireyuca.1`, is Firedancer `v26.11.4` with the client tile. Firedancer v26.11 is full
 Firedancer and runs Alpenglow only: it has no Frankendancer build and no Tower. The release announces gossip client ID
 17, `FireYuca`, with the client on or off.
 
-The source is [yuca-gg/fireyuca](https://github.com/yuca-gg/fireyuca), branch `v26.11.3+fireyuca`: Firedancer's tag
-`v26.11.3` plus one commit. The client's own reference and changelog are in `src/disco/yucacl/` on that branch.
+The source is [yuca-gg/fireyuca](https://github.com/yuca-gg/fireyuca), branch `v26.11.4+fireyuca`: Firedancer's tag
+`v26.11.4` plus one commit. The client's own reference and changelog are in `src/disco/yucacl/` on that branch.
 
 ## Requirements
 

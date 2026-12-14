@@ -40,7 +40,7 @@ Both clients speak the same protocol to the same builder. Pick the one that matc
 
 | Client | Built on | How you turn it on |
 | --- | --- | --- |
-| [FireYuca](./fireyuca/index.md) | Firedancer `v26.11.3` (full Firedancer, Alpenglow) | `[tiles.yucacl]` in the config |
+| [FireYuca](./fireyuca/index.md) | Firedancer `v26.11.4` (full Firedancer, Alpenglow) | `[tiles.yucacl]` in the config |
 | [AgaveYuca](./agaveyuca/index.md) | jito-solana `v4.5.0-jito` | `--yuca-builders` on the command line |
 
 If you run Agave and want to move to Firedancer, pick FireYuca: its [setup guide](./fireyuca/setup.md) and example
